@@ -1,0 +1,45 @@
+{
+  "$schema": "https://developer.microsoft.com/en-us/json-schemas/teams/v1.16/MicrosoftTeams.schema.json",
+  "manifestVersion": "1.16",
+  "version": "1.0.0",
+  "id": "8ccf0c00-61ef-4fcc-86af-dcf60dec0d5a",
+  "packageName": "com.ishita.langchainbot",
+  "developer": {
+    "name": "Ishita",
+    "websiteUrl": "https://Teams_app_Test__Bot_Ishita.azurewebsites.net",
+    "privacyUrl": "https://Teams_app_Test__Bot_Ishita.azurewebsites.net/privacy",
+    "termsOfUseUrl": "https://Teams_app_Test__Bot_Ishita.azurewebsites.net/terms"
+  },
+  "icons": {
+    "color": "color.png",
+    "outline": "outline.png"
+  },
+  "name": {
+    "short": "LangchainBot",
+    "full": "Langchain Bot for Microsoft Teams"
+  },
+  "description": {
+    "short": "AI chatbot using LangChain",
+    "full": "A custom AI chatbot built using Python and LangChain, deployed on Azure and integrated with Microsoft Teams."
+  },
+  "accentColor": "#6264A7",
+  "bots": [
+    {
+      "botId": "8ccf0c00-61ef-4fcc-86af-dcf60dec0d5a",
+      "scopes": [
+        "personal",
+        "team",
+        "groupchat"
+      ],
+      "supportsFiles": false,
+      "isNotificationOnly": false
+    }
+  ],
+  "permissions": [
+    "identity",
+    "messageTeamMembers"
+  ],
+  "validDomains": [
+    "teams_app_test__bot_ishita.azurewebsites.net"
+  ]
+}

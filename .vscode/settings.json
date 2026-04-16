@@ -1,0 +1,9 @@
+{
+  "python.analysis.extraPaths": [
+    "C:/Users/Asus/OneDrive - Tecnoprism Private Limited/Desktop/AI Agent with langchain/teams-langchain-bot/venv/Lib/site-packages"
+  ],
+  "python.analysis.diagnosticMode": "openFilesOnly",
+  "python.defaultInterpreterPath": "C:/Users/Asus/OneDrive - Tecnoprism Private Limited/Desktop/AI Agent with langchain/teams-langchain-bot/venv/Scripts/python.exe",
+  "python.analysis.autoSearchPaths": true,
+  "python.analysis.typeCheckingMode": "basic"
+}
